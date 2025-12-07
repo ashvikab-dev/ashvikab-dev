@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hello, I'm Ashvika.
+## Aspiring Software Developer | Computer Science Student
 
-<!--
-**ashvikab-dev/ashvikab-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a computer science student currently exploring Python programming and the core ideas that make computing work. I enjoy breaking down problems, experimenting with code, and learning how different parts of a program fit together. Even though I’m still early in my journey, I like seeing my progress each time I understand a new concept or get a program to finally run the way I want.
 
-Here are some ideas to get you started:
+### 🔭 Current Projects
+- Developing a text analyzer which computes basic stats,word_frequencies, top_words, readibility and print a report
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 I'm currently learning
+- Python
+- Java
+
+### 💻 Technical Skills
+- Languages: Python, Java
+- Web: HTML5, CSS3, React
+- Tools: Jupyter, Collab
